@@ -1,0 +1,12 @@
+answer,sentiment,score
+"hi i'm third year student tejesh yewale, i'm currenlty workin on data science and mlops project ",negative,30
+"I am a highly motivated individual with strong problem-solving skills and a passion for data science. I have experience working with Python, machine learning models, and data visualization tools. I enjoy learning new technologies and applying them to real-world problems. I believe my analytical thinking and teamwork skills make me a strong candidate for this role.",positive,100
+I have some experience in programming and I like working with data. I have done a few projects and I am interested in learning more about machine learning. I can work in a team and complete tasks on time.,positive,100
+I don't have much experience. I just want a job and I will try to do the work. I am not sure about my skills but I will learn if needed.,negative,70
+"My strengths include strong communication skills, adaptability, and a continuous learning mindset. I take ownership of my work and always try to deliver high-quality results. I am comfortable working in team environments and handling challenges effectively. I am eager to contribute my skills and grow within the organization.",positive,100
+"My strengths include strong communication skills, adaptability, and a continuous learning mindset. and im little bit not have experience as much so i cant do so much in the field",positive,100
+How do you handle data preprocessing and cleaning?,i use the machine learning library pandas for data preprocessing and cleaning,69
+Explain your experience with Python.,"i'm exploring all library on python and making advaced real world project based on python and machine learning, like rain fall predcition, sentiment analysis etc , i'm confident on my skill ",66
+Explain your experience with Python.,i'm am confident on python bcz i done with some most of the project like Rainfall prediction useing ml and doing daily practice of the python form past 1 year ,64
+Explain your experience with Python.,i have work lot on python and create some project and daily practice of python from paast 1 year,53
+Describe a machine learning project you have worked on.,"I ahve create a lot ofprojecct of machine learning and beased like rain fal prediction i cretated useing a ml and supported librayr like pandas, nump, scikit learn and use linear regression model to predict the rainfall it based on dataset adn it learn the tread from the datset and prediction based ont eh model ",78
