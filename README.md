@@ -259,7 +259,6 @@ git push origin feature-name
 Computer Engineering Student | Data Science Enthusiast | AWS Learner
 
 * GitHub: https://github.com/Tejeshyewale
-* LinkedIn: Add Your LinkedIn Profile
 
 ---
 
